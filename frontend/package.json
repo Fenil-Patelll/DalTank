@@ -56,5 +56,17 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "@grpc/grpc-js": "^1.14.7",
+    "nth-check": "^2.1.1",
+    "postcss": "^8.5.34",
+    "serialize-javascript": "^7.1.5",
+    "underscore": "^1.13.8",
+    "uuid": "^11.1.1",
+    "websocket-driver": "^0.8.3"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0"
   }
 }
